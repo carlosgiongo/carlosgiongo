@@ -21,11 +21,8 @@
   
   <br>
   <br>
-  Co-owner da <a href="https://reserveapp.com.br" title="Reserve APP | Sistema para Gestão de Quadras"><img width="62" src="https://reserveapp.com.br/_app/immutable/assets/logo_reserve_estendida.C1dweNHL.png"> Reserve APP</a></code>
-</p>
-
 <p align="center">
-  Co-owner da <a href="https://oestagiario.dev/" title="Estagiário"><img width="48" src="https://www.oestagiario.dev/_next/image?url=%2Festagiario.png&w=256&q=75&dpl=dpl_4GMQVxUpvtT4x4EmNY21Fd89umKF"> Estagiário</a></code>
+  Owner da <a href="https://giongo.dev" title="Consultoria em Tecnologia e Inovação para Empresas | Giongo"><img width="62" src="https://giongo.dev/_next/image?url=%2Fassets%2Fimg%2Flogo%2F1_cut.png&w=384&q=75"> Giongo </a></code>  
 </p>
 
   <!--
